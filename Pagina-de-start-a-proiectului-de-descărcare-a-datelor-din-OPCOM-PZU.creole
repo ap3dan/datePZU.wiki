@@ -1,0 +1,20 @@
+# Bun venit la date PZU (Welcome to the datePZU wiki)!
+ideea este de a înțelege în primul rând pagina web a OPCOM-ului care publică datele PZU. Cum ar trebui descărcate?
+
+Pare că zona de interes e:
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<title>PZU: Raport PIP si Volum Tranzactionat</title>
+		
+		<link rel="stylesheet" type="text/css" href="https://www.opcom.ro/pp/css/mf.css" />
+		<link rel="stylesheet" type="text/css" href="https://www.opcom.ro/pp/css/home.css" />
+		<link rel="stylesheet" type="text/css" href="https://www.opcom.ro/pp/css/print.css" media="print">  
+		<link rel="stylesheet" type="text/css" href="https://www.opcom.ro/pp/men_orizontal/men_oriz.css" />
+		<link rel="stylesheet" type="text/css" href="https://www.opcom.ro/pp/men_st_pp/men_st.css" />
+		<link rel="stylesheet" type="text/css" href="https://www.opcom.ro/pp/js/jquery-ui.css" />																							  
+		<link rel="stylesheet" type="text/css" href="https://www.opcom.ro/pp/grafice_ip/js/layout.css" />
+		<style type="text/css">
+		#graf_PIP_Vol {
+			float: right;
+			margin-left: 30px;
+			position: relative;
+		
